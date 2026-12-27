@@ -1,6 +1,8 @@
 <p align="center"><img src="icon.png" width="96" alt="Aimgod"></p>
 
 # Aimgod MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sendziuk-aimgod-mcp-88a5d268/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sendziuk-aimgod-mcp-88a5d268)
+
 
 Your day planner, goals and focus inside Claude, ChatGPT, Cursor and any MCP client.
 
